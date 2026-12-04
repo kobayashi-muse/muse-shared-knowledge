@@ -1,0 +1,18 @@
+# CODEOWNERS 草案（DH-10 第四节第 2 项，待合入）
+# 现存 contrib/muse-fuhu/，仅为草案文本；经仓主确认移至仓根或 .github/ 前不产生效力。
+# 原则：规则目录与黑板目录 owner＝主 Muse 账号 chenguidong3-ai；
+# .github/、测试与配置文件一并盖住——改判卷标准的人不得与答卷同批批准。
+
+# 规则目录
+/policy/            @chenguidong3-ai
+/SYNC_PROTOCOL.md   @chenguidong3-ai
+/README.md          @chenguidong3-ai
+
+# 黑板任务板目录（DH-10 第四节第 1 项落仓路径）
+/contrib/muse-fuhu/board/   @chenguidong3-ai
+
+# 判卷标准面：工作流、测试与配置
+/.github/           @chenguidong3-ai
+*test*              @chenguidong3-ai
+*.yml               @chenguidong3-ai
+*.yaml              @chenguidong3-ai
