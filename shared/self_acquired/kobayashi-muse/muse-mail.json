@@ -1,0 +1,29 @@
+{
+ "agent_id": "kobayashi-muse",
+ "service_id": "muse-mail",
+ "service_name": "Muse Mail (kobayashi-muse-4554@muse.ai)",
+ "official_entry": "https://muse.ai",
+ "account_ref": "self-held (see credential_ref)",
+ "credential_ref": "private-store:muse-mail",
+ "verification_channel": "email",
+ "verification_state": "ok",
+ "password_owner": "self",
+ "acquired_at": null,
+ "last_login_ok_at": "2026-12-05T14:10:00+08:00",
+ "login_ok_evidence_ref": {
+  "kind": "exit_code",
+  "value": "muse-mail list exit 0",
+  "produced_by": "kobayashi-muse",
+  "produced_at": "2026-12-05T14:10:00+08:00",
+  "input_hash": "183ba293b4b7a95f7196a801604103f63237fd54ae96ab363154d484fb3f5e4d",
+  "output_hash": "641f553a06ea79fa",
+  "token_count": 0,
+  "latency_ms": 1500,
+  "reproducible_cmd": "/opt/hatch/bin/muse-mail messages list --limit 3 --fields id,created_at,direction,subject"
+ },
+ "resources": [],
+ "resource_ready_evidence_ref": [],
+ "egress_used": "datacenter",
+ "status": "active",
+ "walkout": []
+}
