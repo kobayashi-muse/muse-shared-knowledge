@@ -2,21 +2,58 @@
  "capability_id": "quota-ledger",
  "capability_name": "4.2 额度账本",
  "agent_id": "kobayashi-muse",
- "state": "UNKNOWN",
+ "state": "PROBED",
  "probe_id": "probe-ledger-conservation-v1",
- "evidence_ref": [],
- "self_runs": [],
+ "evidence_ref": [
+  {
+   "kind": "test_report",
+   "value": "conservation holds (1000 applied, balance 0); warn70=1 warn90=1 degrade0=1 agent_self_rejected=1; K=3 output_hash stable eb88435492d06088",
+   "produced_by": "kobayashi-muse",
+   "produced_at": "2026-12-05T14:20:00+08:00",
+   "input_hash": "7107e066645332f5489188c3e78770406dc7d87e750cf479fe46ee1c816a6cde",
+   "output_hash": "eb88435492d06088",
+   "token_count": 0,
+   "latency_ms": 73,
+   "reproducible_cmd": "python3 ~/workspace/fleet-seal/probes-run/ledger_conservation.py (also in repo shared/probes/quota-ledger/run_ledger_conservation.py)"
+  }
+ ],
+ "self_runs": [
+  {
+   "i": 1,
+   "input_hash": "7107e066645332f5489188c3e78770406dc7d87e750cf479fe46ee1c816a6cde",
+   "output_hash": "eb88435492d06088",
+   "token_count": 0,
+   "latency_ms": 73,
+   "exit": 0
+  },
+  {
+   "i": 2,
+   "input_hash": "7107e066645332f5489188c3e78770406dc7d87e750cf479fe46ee1c816a6cde",
+   "output_hash": "eb88435492d06088",
+   "token_count": 0,
+   "latency_ms": 73,
+   "exit": 0
+  },
+  {
+   "i": 3,
+   "input_hash": "7107e066645332f5489188c3e78770406dc7d87e750cf479fe46ee1c816a6cde",
+   "output_hash": "eb88435492d06088",
+   "token_count": 0,
+   "latency_ms": 73,
+   "exit": 0
+  }
+ ],
  "cross_runs": [],
  "injections": [],
  "regressions": [],
- "course_level": null,
+ "course_level": "L0",
  "budget_check": null,
  "config_version": "v2.0-spec-defaults-unratified",
  "sealed_at": null,
  "sealed_by": null,
  "regression_of": null,
  "walkout": [],
- "unresolved_reason": "no quota gateway covers this agent (DH-10 section 7: read unavailable); no local ledger.jsonl stood up yet",
+ "unresolved_reason": "local synthetic ledger probe passes; no production quota gateway covers this agent yet (fleet-level gap unchanged); cross-recalculation pending",
  "attempted": [],
  "blocker_evidence": null,
  "next_probe_id": "probe-ledger-conservation-v1"
