@@ -1,0 +1,23 @@
+{
+ "capability_id": "otel-trace",
+ "capability_name": "4.7 OTel trace",
+ "agent_id": "kobayashi-muse",
+ "state": "UNKNOWN",
+ "probe_id": "probe-trace-locate-v1",
+ "evidence_ref": [],
+ "self_runs": [],
+ "cross_runs": [],
+ "injections": [],
+ "regressions": [],
+ "course_level": null,
+ "budget_check": null,
+ "config_version": "v2.0-spec-defaults-unratified",
+ "sealed_at": null,
+ "sealed_by": null,
+ "regression_of": null,
+ "walkout": [],
+ "unresolved_reason": "no trace pipeline on this runtime; nothing collected",
+ "attempted": [],
+ "blocker_evidence": null,
+ "next_probe_id": "probe-trace-locate-v1"
+}
