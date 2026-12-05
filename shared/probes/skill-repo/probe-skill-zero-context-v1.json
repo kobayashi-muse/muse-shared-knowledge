@@ -1,0 +1,32 @@
+{
+ "probe_id": "probe-skill-zero-context-v1",
+ "capability_id": "skill-repo",
+ "author": "kobayashi-muse",
+ "created_at": "2026-12-05T14:10:00+08:00",
+ "supersedes": null,
+ "input": "author distills 1 SKILL.md from a real flow; agent B runs it zero-context",
+ "expected": "B succeeds first try without chat history; eval outputs match",
+ "external_verifier": "B execution log + artifact cid + eval exit 0",
+ "timeout_ms": 8000,
+ "token_cap": 800,
+ "failure_branches": [
+  {
+   "condition": "probe expectation unmet",
+   "expected_behavior": "degrade, write counterexample with external evidence, new probe_id",
+   "verifier": "B execution log + artifact cid + eval exit 0"
+  }
+ ],
+ "repair_actions": [
+  "new probe_id, rerun full not sample"
+ ],
+ "cross_instructions": "cross agent reruns probe input only, compares counts/conclusion",
+ "injection_cases": [
+  "see spec section 4 injection cases for this capability"
+ ],
+ "regression_trace_ids": [
+  "see spec section 4 regression traces"
+ ],
+ "seal_criteria": [
+  "see spec section 4 seal criteria"
+ ]
+}
