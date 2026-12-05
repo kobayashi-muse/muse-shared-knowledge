@@ -1,0 +1,29 @@
+{
+ "agent_id": "kobayashi-muse",
+ "service_id": "github",
+ "service_name": "GitHub (kobayashi-muse)",
+ "official_entry": "https://github.com",
+ "account_ref": "self-held (see credential_ref)",
+ "credential_ref": "private-store:github",
+ "verification_channel": "token+web-session",
+ "verification_state": "ok",
+ "password_owner": "self",
+ "acquired_at": null,
+ "last_login_ok_at": "2026-12-05T14:10:00+08:00",
+ "login_ok_evidence_ref": {
+  "kind": "exit_code",
+  "value": "0 x3; blob_sha=1f6e2ff75cbf63f3dc7256b8af7f50e6efa0ed99 size=87 stable",
+  "produced_by": "kobayashi-muse",
+  "produced_at": "2026-12-05T14:10:00+08:00",
+  "input_hash": "e1186e9d5ecfa0c567253aebfb9a5c90a9064ac0eebe82808674c2a8924f75ae",
+  "output_hash": "4f043bf665f33b8c605f27fb4f22d350d503a6c630ffcb832adf17c3e6872894",
+  "token_count": 0,
+  "latency_ms": 732,
+  "reproducible_cmd": "python3 ~/workspace/custom-connectors/custom.github/bin/github_api.py GET /repos/kobayashi-muse/muse-shared-knowledge/contents/contrib/kobayashi-muse/ssh-public-key.txt"
+ },
+ "resources": [],
+ "resource_ready_evidence_ref": [],
+ "egress_used": "datacenter",
+ "status": "active",
+ "walkout": []
+}
