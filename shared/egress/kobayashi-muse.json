@@ -1,0 +1,35 @@
+{
+ "agent_id": "kobayashi-muse",
+ "profiles": [
+  {
+   "id": "cloud-dc-env1",
+   "kind": "datacenter",
+   "usable": true,
+   "last_ok_at": "2026-12-05T14:10:00+08:00",
+   "accepted_by": [
+    "github",
+    "kuma",
+    "fuhuhuaqiao.com"
+   ]
+  },
+  {
+   "id": "cloud-dc-env2",
+   "kind": "datacenter",
+   "usable": true,
+   "last_ok_at": "2026-12-05T14:10:00+08:00",
+   "accepted_by": [
+    "huggingface"
+   ]
+  },
+  {
+   "id": "residential-static",
+   "kind": "residential_static",
+   "usable": false,
+   "last_ok_at": null,
+   "accepted_by": []
+  }
+ ],
+ "current": "cloud-dc-env1",
+ "isolation": "per_agent",
+ "rotation": "on_platform_reject"
+}
