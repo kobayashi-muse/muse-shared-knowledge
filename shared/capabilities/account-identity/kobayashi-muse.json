@@ -100,5 +100,14 @@
  "unresolved_reason": "checklist not yet cross-compared; 15 email-registered services pending login re-verification under this spec",
  "attempted": [],
  "blocker_evidence": null,
- "next_probe_id": "probe-access-liveness-v2"
+ "next_probe_id": "probe-access-liveness-v2",
+ "live_since": null,
+ "task_ids": [],
+ "acquire_during_task": [],
+ "gate_rejections": [],
+ "heal_events": [],
+ "meta_verify": [],
+ "bud_transfer": [],
+ "dag_bindings": [],
+ "pass_at_n_history": []
 }
