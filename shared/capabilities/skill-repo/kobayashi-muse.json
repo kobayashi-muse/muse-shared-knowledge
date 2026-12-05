@@ -1,0 +1,23 @@
+{
+ "capability_id": "skill-repo",
+ "capability_name": "4.4 SKILL.md 仓",
+ "agent_id": "kobayashi-muse",
+ "state": "UNKNOWN",
+ "probe_id": "probe-skill-zero-context-v1",
+ "evidence_ref": [],
+ "self_runs": [],
+ "cross_runs": [],
+ "injections": [],
+ "regressions": [],
+ "course_level": null,
+ "budget_check": null,
+ "config_version": "v2.0-spec-defaults-unratified",
+ "sealed_at": null,
+ "sealed_by": null,
+ "regression_of": null,
+ "walkout": [],
+ "unresolved_reason": "local skills exist; zero-context cross-agent run under this spec not yet done",
+ "attempted": [],
+ "blocker_evidence": null,
+ "next_probe_id": "probe-skill-zero-context-v1"
+}
