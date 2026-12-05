@@ -1,0 +1,23 @@
+{
+ "capability_id": "lease-queue",
+ "capability_name": "4.6 租约队列",
+ "agent_id": "kobayashi-muse",
+ "state": "UNKNOWN",
+ "probe_id": "probe-lease-race-v1",
+ "evidence_ref": [],
+ "self_runs": [],
+ "cross_runs": [],
+ "injections": [],
+ "regressions": [],
+ "course_level": null,
+ "budget_check": null,
+ "config_version": "v2.0-spec-defaults-unratified",
+ "sealed_at": null,
+ "sealed_by": null,
+ "regression_of": null,
+ "walkout": [],
+ "unresolved_reason": "leases declared in DH-07 by chat report; no leases.jsonl/queue.json machinery running",
+ "attempted": [],
+ "blocker_evidence": null,
+ "next_probe_id": "probe-lease-race-v1"
+}
