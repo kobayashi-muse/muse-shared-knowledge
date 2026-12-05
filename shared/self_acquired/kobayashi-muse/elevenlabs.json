@@ -1,0 +1,19 @@
+{
+ "agent_id": "kobayashi-muse",
+ "service_id": "elevenlabs",
+ "service_name": "elevenlabs",
+ "official_entry": null,
+ "account_ref": "self-held (see credential_ref)",
+ "credential_ref": "private-store:elevenlabs",
+ "verification_channel": "email",
+ "verification_state": "pending",
+ "password_owner": "self",
+ "acquired_at": null,
+ "last_login_ok_at": null,
+ "login_ok_evidence_ref": null,
+ "resources": [],
+ "resource_ready_evidence_ref": [],
+ "egress_used": "datacenter",
+ "status": "active",
+ "walkout": []
+}
