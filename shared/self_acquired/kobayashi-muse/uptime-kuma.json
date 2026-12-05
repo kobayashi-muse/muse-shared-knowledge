@@ -1,0 +1,31 @@
+{
+ "agent_id": "kobayashi-muse",
+ "service_id": "uptime-kuma",
+ "service_name": "Uptime Kuma (self-hosted)",
+ "official_entry": "https://kuma.fuhuhuaqiao.com",
+ "account_ref": "self-held (see credential_ref)",
+ "credential_ref": "private-store:uptime-kuma",
+ "verification_channel": "self-set password",
+ "verification_state": "ok",
+ "password_owner": "self",
+ "acquired_at": null,
+ "last_login_ok_at": "2026-12-05T14:10:00+08:00",
+ "login_ok_evidence_ref": {
+  "kind": "login_ok",
+  "value": "socket.io login ok; monitorList = 3 monitors all active",
+  "produced_by": "kobayashi-muse",
+  "produced_at": "2026-12-05T14:10:00+08:00",
+  "input_hash": "f00a162759472b135b0f556cbc090309b5024b92b90321a565f14aa7be1c4933",
+  "output_hash": "9dc8dc08473a0371e54bf06877169482ef6fe994ec386a13392dce37d76e972e",
+  "token_count": 0,
+  "latency_ms": 9000,
+  "reproducible_cmd": "/tmp/kuma-venv/bin/python ~/workspace/goals/fuhu-workstation-wechat-bridging-pilot/hidden_files/tools/kuma_monitor_read.py (venv: python-socketio requests websocket-client; password read from ~/.secrets/kuma-admin.pass)"
+ },
+ "resources": [
+  "monitoring"
+ ],
+ "resource_ready_evidence_ref": [],
+ "egress_used": "datacenter",
+ "status": "active",
+ "walkout": []
+}
