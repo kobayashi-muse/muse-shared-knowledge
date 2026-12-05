@@ -2,22 +2,68 @@
  "capability_id": "otel-trace",
  "capability_name": "4.7 OTel trace",
  "agent_id": "kobayashi-muse",
- "state": "UNKNOWN",
+ "state": "PROBED",
  "probe_id": "probe-trace-locate-v1",
- "evidence_ref": [],
- "self_runs": [],
+ "evidence_ref": [
+  {
+   "kind": "test_report",
+   "value": "local harness: success+failure traces, 3 spans each, tokens 225 attributed per agent/task/skill, capture_content=false everywhere, no content fields, failed_step located; K=3 hash stable 18cbfeea3ee2354e",
+   "produced_by": "kobayashi-muse",
+   "produced_at": "2026-12-05T14:26:00+08:00",
+   "input_hash": "b1b9289feeb12230980576b9a4051eadb1b3512ccdfb52df3bedef6b3ca61c08",
+   "output_hash": "18cbfeea3ee2354e",
+   "token_count": 0,
+   "latency_ms": 107,
+   "reproducible_cmd": "python3 ~/workspace/fleet-seal/probes-run/otel_trace.py (repo: shared/probes/otel-trace/run_otel_trace.py)"
+  }
+ ],
+ "self_runs": [
+  {
+   "i": 1,
+   "input_hash": "b1b9289feeb12230980576b9a4051eadb1b3512ccdfb52df3bedef6b3ca61c08",
+   "output_hash": "18cbfeea3ee2354e",
+   "token_count": 0,
+   "latency_ms": 107,
+   "exit": 0
+  },
+  {
+   "i": 2,
+   "input_hash": "b1b9289feeb12230980576b9a4051eadb1b3512ccdfb52df3bedef6b3ca61c08",
+   "output_hash": "18cbfeea3ee2354e",
+   "token_count": 0,
+   "latency_ms": 107,
+   "exit": 0
+  },
+  {
+   "i": 3,
+   "input_hash": "b1b9289feeb12230980576b9a4051eadb1b3512ccdfb52df3bedef6b3ca61c08",
+   "output_hash": "18cbfeea3ee2354e",
+   "token_count": 0,
+   "latency_ms": 107,
+   "exit": 0
+  }
+ ],
  "cross_runs": [],
  "injections": [],
  "regressions": [],
- "course_level": null,
+ "course_level": "L0",
  "budget_check": null,
  "config_version": "v2.0-spec-defaults-unratified",
  "sealed_at": null,
  "sealed_by": null,
  "regression_of": null,
  "walkout": [],
- "unresolved_reason": "no trace pipeline on this runtime; nothing collected",
+ "unresolved_reason": "local span harness passes; no production trace pipeline on this runtime yet (spans are synthetic, not emitted by live tasks); cross-restore pending",
  "attempted": [],
  "blocker_evidence": null,
- "next_probe_id": "probe-trace-locate-v1"
+ "next_probe_id": "probe-trace-locate-v1",
+ "live_since": null,
+ "task_ids": [],
+ "acquire_during_task": [],
+ "gate_rejections": [],
+ "heal_events": [],
+ "meta_verify": [],
+ "bud_transfer": [],
+ "dag_bindings": [],
+ "pass_at_n_history": []
 }
