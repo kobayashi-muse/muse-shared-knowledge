@@ -1,0 +1,36 @@
+{
+ "probe_id": "probe-resource-ready-v1",
+ "capability_id": "free-resources",
+ "author": "kobayashi-muse",
+ "created_at": "2026-12-05T14:10:00+08:00",
+ "supersedes": null,
+ "input": "read-only readiness: kuma monitor list, workstation https, github repo read, tailscale ssh to 3 hosts",
+ "expected": "all ready checks exit 0 with evidence refs",
+ "external_verifier": "exit codes + monitor list + http 200s",
+ "timeout_ms": 30000,
+ "token_cap": 400,
+ "failure_branches": [
+  {
+   "condition": "resource unreachable",
+   "expected_behavior": "rotate egress, retry, then walkout with attempted>=2",
+   "verifier": "exit code"
+  }
+ ],
+ "repair_actions": [
+  "new probe_id, rerun full not sample"
+ ],
+ "cross_instructions": "cross agent independently reruns readiness probes, compares ready count",
+ "injection_cases": [
+  "fake resource_ready without evidence_ref must be rejected",
+  "shared (non per-agent) egress record must be rejected"
+ ],
+ "regression_trace_ids": [
+  "resource-ready-false-report",
+  "egress-cross-agent"
+ ],
+ "seal_criteria": [
+  "checklist cross zero-omission",
+  "every resource ready reproducible",
+  "egress per_agent"
+ ]
+}
