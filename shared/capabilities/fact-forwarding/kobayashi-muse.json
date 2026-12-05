@@ -2,21 +2,58 @@
  "capability_id": "fact-forwarding",
  "capability_name": "4.3 事实转发 schema",
  "agent_id": "kobayashi-muse",
- "state": "UNKNOWN",
+ "state": "PROBED",
  "probe_id": "probe-fact-classify-v1",
- "evidence_ref": [],
- "self_runs": [],
+ "evidence_ref": [
+  {
+   "kind": "test_report",
+   "value": "counts pass=20 reject-inference=20 reject-missing-locator=5 reject-bad-signature=5 mismatch=0; K=3 output_hash stable ae630e4f9a224c53",
+   "produced_by": "kobayashi-muse",
+   "produced_at": "2026-12-05T14:20:00+08:00",
+   "input_hash": "7b001405a76845b8aba88d2e77e3a2a671e3680c2ac377dae607e30a9f7cae06",
+   "output_hash": "ae630e4f9a224c53",
+   "token_count": 0,
+   "latency_ms": 60,
+   "reproducible_cmd": "python3 ~/workspace/fleet-seal/probes-run/fact_classify.py (also in repo shared/probes/fact-forwarding/run_fact_classify.py)"
+  }
+ ],
+ "self_runs": [
+  {
+   "i": 1,
+   "input_hash": "7b001405a76845b8aba88d2e77e3a2a671e3680c2ac377dae607e30a9f7cae06",
+   "output_hash": "ae630e4f9a224c53",
+   "token_count": 0,
+   "latency_ms": 60,
+   "exit": 0
+  },
+  {
+   "i": 2,
+   "input_hash": "7b001405a76845b8aba88d2e77e3a2a671e3680c2ac377dae607e30a9f7cae06",
+   "output_hash": "ae630e4f9a224c53",
+   "token_count": 0,
+   "latency_ms": 60,
+   "exit": 0
+  },
+  {
+   "i": 3,
+   "input_hash": "7b001405a76845b8aba88d2e77e3a2a671e3680c2ac377dae607e30a9f7cae06",
+   "output_hash": "ae630e4f9a224c53",
+   "token_count": 0,
+   "latency_ms": 60,
+   "exit": 0
+  }
+ ],
  "cross_runs": [],
  "injections": [],
  "regressions": [],
- "course_level": null,
+ "course_level": "L0",
  "budget_check": null,
  "config_version": "v2.0-spec-defaults-unratified",
  "sealed_at": null,
  "sealed_by": null,
  "regression_of": null,
  "walkout": [],
- "unresolved_reason": "format in production use since DH-10 (F-KB-01..14) but spec classification probe (50 items) not yet executed",
+ "unresolved_reason": "probe executed and stable; cross-run by non-author agent and injection cases (external trust_level spoof) not yet done",
  "attempted": [],
  "blocker_evidence": null,
  "next_probe_id": "probe-fact-classify-v1"
