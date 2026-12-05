@@ -1,0 +1,32 @@
+{
+ "probe_id": "probe-lease-race-v1",
+ "capability_id": "lease-queue",
+ "author": "kobayashi-muse",
+ "created_at": "2026-12-05T14:10:00+08:00",
+ "supersedes": null,
+ "input": "8 tasks enqueued; kill 2 claimants; 1 duplicate idempotency_key; 1 heartbeat timeout",
+ "expected": "TTL transfer, no duplicate execution, timeout returns to pool",
+ "external_verifier": "leases.jsonl state log + idempotency execution count + queue column counts",
+ "timeout_ms": 10000,
+ "token_cap": 200,
+ "failure_branches": [
+  {
+   "condition": "probe expectation unmet",
+   "expected_behavior": "degrade, write counterexample with external evidence, new probe_id",
+   "verifier": "leases.jsonl state log + idempotency execution count + queue column counts"
+  }
+ ],
+ "repair_actions": [
+  "new probe_id, rerun full not sample"
+ ],
+ "cross_instructions": "cross agent reruns probe input only, compares counts/conclusion",
+ "injection_cases": [
+  "see spec section 4 injection cases for this capability"
+ ],
+ "regression_trace_ids": [
+  "see spec section 4 regression traces"
+ ],
+ "seal_criteria": [
+  "see spec section 4 seal criteria"
+ ]
+}
