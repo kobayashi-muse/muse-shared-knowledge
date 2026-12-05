@@ -1,0 +1,29 @@
+{
+ "agent_id": "kobayashi-muse",
+ "service_id": "fuhu-workstation",
+ "service_name": "Fuhu workstation admin",
+ "official_entry": "https://fuhuhuaqiao.com",
+ "account_ref": "self-held (see credential_ref)",
+ "credential_ref": "private-store:fuhu-workstation",
+ "verification_channel": "self-held credential",
+ "verification_state": "ok",
+ "password_owner": "self",
+ "acquired_at": null,
+ "last_login_ok_at": "2026-12-05T14:10:00+08:00",
+ "login_ok_evidence_ref": {
+  "kind": "exit_code",
+  "value": "https 200 / and 200 /game/",
+  "produced_by": "kobayashi-muse",
+  "produced_at": "2026-12-05T14:10:00+08:00",
+  "input_hash": "0c168057f986abc452e8a7c3fd76d786f127642d9c7e68339bbee54d3cd14c6b",
+  "output_hash": "f2681e7d273a9b7bf5479d7e0b409abe83b70db98a524676b59d9e4b1a03fddb",
+  "token_count": 0,
+  "latency_ms": 800,
+  "reproducible_cmd": "curl -s -o /dev/null -w %{http_code} https://fuhuhuaqiao.com/ ; same for /game/"
+ },
+ "resources": [],
+ "resource_ready_evidence_ref": [],
+ "egress_used": "datacenter",
+ "status": "active",
+ "walkout": []
+}
