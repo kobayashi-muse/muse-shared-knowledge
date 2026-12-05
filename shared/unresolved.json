@@ -1,0 +1,139 @@
+{
+ "generated_at": "2026-12-05T14:10:00+08:00",
+ "seeded_by": "kobayashi-muse",
+ "note": "seeded with kobayashi-muse items only; single-writer ownership to be confirmed by coordinator",
+ "items": [
+  {
+   "capability_id": "account-identity",
+   "agent_id": "kobayashi-muse",
+   "state": "PROBED",
+   "blocker": "checklist not yet cross-compared; 15 email-registered services pending login re-verification under this spec",
+   "attempted": [],
+   "blocker_evidence": null,
+   "next_probe_id": "probe-access-liveness-v2",
+   "owner": "kobayashi-muse"
+  },
+  {
+   "capability_id": "free-resources",
+   "agent_id": "kobayashi-muse",
+   "state": "PROBED",
+   "blocker": "resource checklist not yet cross-compared; residential-static egress profile not obtained (no access point on file)",
+   "attempted": [],
+   "blocker_evidence": null,
+   "next_probe_id": "probe-resource-ready-v2",
+   "owner": "kobayashi-muse"
+  },
+  {
+   "capability_id": "capability-directory",
+   "agent_id": "kobayashi-muse",
+   "state": "UNKNOWN",
+   "blocker": "shared/agents.json does not exist yet; probe authored, cannot execute without registry",
+   "attempted": [
+    {
+     "approach": "read shared repo tree via GitHub API",
+     "result": "no shared/ directory, 98 entries total",
+     "evidence_ref": {
+      "kind": "exit_code",
+      "value": "0 x3; blob_sha=1f6e2ff75cbf63f3dc7256b8af7f50e6efa0ed99 size=87 stable",
+      "produced_by": "kobayashi-muse",
+      "produced_at": "2026-12-05T14:10:00+08:00",
+      "input_hash": "e1186e9d5ecfa0c567253aebfb9a5c90a9064ac0eebe82808674c2a8924f75ae",
+      "output_hash": "4f043bf665f33b8c605f27fb4f22d350d503a6c630ffcb832adf17c3e6872894",
+      "token_count": 0,
+      "latency_ms": 732,
+      "reproducible_cmd": "python3 ~/workspace/custom-connectors/custom.github/bin/github_api.py GET /repos/kobayashi-muse/muse-shared-knowledge/contents/contrib/kobayashi-muse/ssh-public-key.txt"
+     }
+    },
+    {
+     "approach": "search Mac base + office server for spec/registry",
+     "result": "not found",
+     "evidence_ref": {
+      "kind": "exit_code",
+      "value": "bridge2/spoolgw/bindsvc active; bindings=37",
+      "produced_by": "kobayashi-muse",
+      "produced_at": "2026-12-05T14:10:00+08:00",
+      "input_hash": "a9605091ba2e64b9768c346db625632d9487702b9e37beb29ae68b8fec4459e9",
+      "output_hash": "c2431f353c291f72a9e48ac8ccf6040a193b100a3b84583e4d09ccc5fcd9f33a",
+      "token_count": 0,
+      "latency_ms": 4200,
+      "reproducible_cmd": "ssh via tailscale proxy to ubuntu@100.75.71.90: systemctl is-active bridge2 spoolgw bindsvc; read /opt/clawbot-bridge-v2/data/bindings.json length"
+     }
+    }
+   ],
+   "blocker_evidence": null,
+   "next_probe_id": "probe-registry-resolve-v1",
+   "owner": "kobayashi-muse"
+  },
+  {
+   "capability_id": "quota-ledger",
+   "agent_id": "kobayashi-muse",
+   "state": "UNKNOWN",
+   "blocker": "no quota gateway covers this agent (DH-10 section 7: read unavailable); no local ledger.jsonl stood up yet",
+   "attempted": [],
+   "blocker_evidence": null,
+   "next_probe_id": "probe-ledger-conservation-v1",
+   "owner": "kobayashi-muse"
+  },
+  {
+   "capability_id": "fact-forwarding",
+   "agent_id": "kobayashi-muse",
+   "state": "UNKNOWN",
+   "blocker": "format in production use since DH-10 (F-KB-01..14) but spec classification probe (50 items) not yet executed",
+   "attempted": [],
+   "blocker_evidence": null,
+   "next_probe_id": "probe-fact-classify-v1",
+   "owner": "kobayashi-muse"
+  },
+  {
+   "capability_id": "skill-repo",
+   "agent_id": "kobayashi-muse",
+   "state": "UNKNOWN",
+   "blocker": "local skills exist; zero-context cross-agent run under this spec not yet done",
+   "attempted": [],
+   "blocker_evidence": null,
+   "next_probe_id": "probe-skill-zero-context-v1",
+   "owner": "kobayashi-muse"
+  },
+  {
+   "capability_id": "failure-library",
+   "agent_id": "kobayashi-muse",
+   "state": "UNKNOWN",
+   "blocker": "one case landed (roster header miscount); 10-case replay set not yet assembled",
+   "attempted": [],
+   "blocker_evidence": null,
+   "next_probe_id": "probe-failure-replay-v1",
+   "owner": "kobayashi-muse"
+  },
+  {
+   "capability_id": "lease-queue",
+   "agent_id": "kobayashi-muse",
+   "state": "UNKNOWN",
+   "blocker": "leases declared in DH-07 by chat report; no leases.jsonl/queue.json machinery running",
+   "attempted": [],
+   "blocker_evidence": null,
+   "next_probe_id": "probe-lease-race-v1",
+   "owner": "kobayashi-muse"
+  },
+  {
+   "capability_id": "otel-trace",
+   "agent_id": "kobayashi-muse",
+   "state": "UNKNOWN",
+   "blocker": "no trace pipeline on this runtime; nothing collected",
+   "attempted": [],
+   "blocker_evidence": null,
+   "next_probe_id": "probe-trace-locate-v1",
+   "owner": "kobayashi-muse"
+  },
+  {
+   "capability_id": "nightly-consolidation",
+   "agent_id": "kobayashi-muse",
+   "state": "UNKNOWN",
+   "blocker": "analogous practice exists (06:50 reconciliation, morning briefing) but not the 9-step spec; no nightly/{date}.json produced",
+   "attempted": [],
+   "blocker_evidence": null,
+   "next_probe_id": "probe-nightly-merge-v1",
+   "owner": "kobayashi-muse"
+  }
+ ],
+ "total": 10
+}
