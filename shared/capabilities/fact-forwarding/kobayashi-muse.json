@@ -1,0 +1,23 @@
+{
+ "capability_id": "fact-forwarding",
+ "capability_name": "4.3 事实转发 schema",
+ "agent_id": "kobayashi-muse",
+ "state": "UNKNOWN",
+ "probe_id": "probe-fact-classify-v1",
+ "evidence_ref": [],
+ "self_runs": [],
+ "cross_runs": [],
+ "injections": [],
+ "regressions": [],
+ "course_level": null,
+ "budget_check": null,
+ "config_version": "v2.0-spec-defaults-unratified",
+ "sealed_at": null,
+ "sealed_by": null,
+ "regression_of": null,
+ "walkout": [],
+ "unresolved_reason": "format in production use since DH-10 (F-KB-01..14) but spec classification probe (50 items) not yet executed",
+ "attempted": [],
+ "blocker_evidence": null,
+ "next_probe_id": "probe-fact-classify-v1"
+}
