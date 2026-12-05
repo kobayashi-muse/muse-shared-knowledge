@@ -19,5 +19,14 @@
  "unresolved_reason": "analogous practice exists (06:50 reconciliation, morning briefing) but not the 9-step spec; no nightly/{date}.json produced",
  "attempted": [],
  "blocker_evidence": null,
- "next_probe_id": "probe-nightly-merge-v1"
+ "next_probe_id": "probe-nightly-merge-v1",
+ "live_since": null,
+ "task_ids": [],
+ "acquire_during_task": [],
+ "gate_rejections": [],
+ "heal_events": [],
+ "meta_verify": [],
+ "bud_transfer": [],
+ "dag_bindings": [],
+ "pass_at_n_history": []
 }
