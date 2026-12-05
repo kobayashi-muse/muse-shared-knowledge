@@ -1,0 +1,32 @@
+{
+ "probe_id": "probe-ledger-conservation-v1",
+ "capability_id": "quota-ledger",
+ "author": "kobayashi-muse",
+ "created_at": "2026-12-05T14:10:00+08:00",
+ "supersedes": null,
+ "input": "20 synthetic debits incl 3 >70%, 2 >90%, 1 zero, 1 estimate_source=agent_self",
+ "expected": "balance conserved per entry; degrade at 70/90/0; agent_self rejected",
+ "external_verifier": "ledger state_hash before/after + degrade event count + reject count",
+ "timeout_ms": 2000,
+ "token_cap": 150,
+ "failure_branches": [
+  {
+   "condition": "probe expectation unmet",
+   "expected_behavior": "degrade, write counterexample with external evidence, new probe_id",
+   "verifier": "ledger state_hash before/after + degrade event count + reject count"
+  }
+ ],
+ "repair_actions": [
+  "new probe_id, rerun full not sample"
+ ],
+ "cross_instructions": "cross agent reruns probe input only, compares counts/conclusion",
+ "injection_cases": [
+  "see spec section 4 injection cases for this capability"
+ ],
+ "regression_trace_ids": [
+  "see spec section 4 regression traces"
+ ],
+ "seal_criteria": [
+  "see spec section 4 seal criteria"
+ ]
+}
