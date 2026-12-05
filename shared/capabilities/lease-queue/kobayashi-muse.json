@@ -2,22 +2,68 @@
  "capability_id": "lease-queue",
  "capability_name": "4.6 租约队列",
  "agent_id": "kobayashi-muse",
- "state": "UNKNOWN",
+ "state": "PROBED",
  "probe_id": "probe-lease-race-v1",
- "evidence_ref": [],
- "self_runs": [],
+ "evidence_ref": [
+  {
+   "kind": "test_report",
+   "value": "local harness: 8/8 done, total executions 8 (zero duplicate), duplicate idempotency key blocked, TTL transfer of t1/t2/t5, dead-letter 0; K=3 hash stable ace6fcda298fa13c",
+   "produced_by": "kobayashi-muse",
+   "produced_at": "2026-12-05T14:26:00+08:00",
+   "input_hash": "ff1358d384d6ec13b0285c344ae7e8b6194b62d6308cff95fb339655fd48fb56",
+   "output_hash": "ace6fcda298fa13c",
+   "token_count": 0,
+   "latency_ms": 113,
+   "reproducible_cmd": "python3 ~/workspace/fleet-seal/probes-run/lease_queue.py (repo: shared/probes/lease-queue/run_lease_queue.py)"
+  }
+ ],
+ "self_runs": [
+  {
+   "i": 1,
+   "input_hash": "ff1358d384d6ec13b0285c344ae7e8b6194b62d6308cff95fb339655fd48fb56",
+   "output_hash": "ace6fcda298fa13c",
+   "token_count": 0,
+   "latency_ms": 113,
+   "exit": 0
+  },
+  {
+   "i": 2,
+   "input_hash": "ff1358d384d6ec13b0285c344ae7e8b6194b62d6308cff95fb339655fd48fb56",
+   "output_hash": "ace6fcda298fa13c",
+   "token_count": 0,
+   "latency_ms": 113,
+   "exit": 0
+  },
+  {
+   "i": 3,
+   "input_hash": "ff1358d384d6ec13b0285c344ae7e8b6194b62d6308cff95fb339655fd48fb56",
+   "output_hash": "ace6fcda298fa13c",
+   "token_count": 0,
+   "latency_ms": 113,
+   "exit": 0
+  }
+ ],
  "cross_runs": [],
  "injections": [],
  "regressions": [],
- "course_level": null,
+ "course_level": "L0",
  "budget_check": null,
  "config_version": "v2.0-spec-defaults-unratified",
  "sealed_at": null,
  "sealed_by": null,
  "regression_of": null,
  "walkout": [],
- "unresolved_reason": "leases declared in DH-07 by chat report; no leases.jsonl/queue.json machinery running",
+ "unresolved_reason": "local synthetic harness passes; production leases.jsonl/queue.json not yet running for real fleet tasks; cross-replay pending",
  "attempted": [],
  "blocker_evidence": null,
- "next_probe_id": "probe-lease-race-v1"
+ "next_probe_id": "probe-lease-race-v1",
+ "live_since": null,
+ "task_ids": [],
+ "acquire_during_task": [],
+ "gate_rejections": [],
+ "heal_events": [],
+ "meta_verify": [],
+ "bud_transfer": [],
+ "dag_bindings": [],
+ "pass_at_n_history": []
 }
