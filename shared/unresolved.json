@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:20:00+08:00",
+ "generated_at": "2026-12-05T14:26:00+08:00",
  "seeded_by": "kobayashi-muse",
  "note": "seeded with kobayashi-muse items only; single-writer ownership to be confirmed by coordinator",
  "items": [
@@ -107,8 +107,8 @@
   {
    "capability_id": "lease-queue",
    "agent_id": "kobayashi-muse",
-   "state": "UNKNOWN",
-   "blocker": "leases declared in DH-07 by chat report; no leases.jsonl/queue.json machinery running",
+   "state": "PROBED",
+   "blocker": "local synthetic harness passes; production leases.jsonl/queue.json not yet running for real fleet tasks; cross-replay pending",
    "attempted": [],
    "blocker_evidence": null,
    "next_probe_id": "probe-lease-race-v1",
@@ -117,8 +117,8 @@
   {
    "capability_id": "otel-trace",
    "agent_id": "kobayashi-muse",
-   "state": "UNKNOWN",
-   "blocker": "no trace pipeline on this runtime; nothing collected",
+   "state": "PROBED",
+   "blocker": "local span harness passes; no production trace pipeline on this runtime yet (spans are synthetic, not emitted by live tasks); cross-restore pending",
    "attempted": [],
    "blocker_evidence": null,
    "next_probe_id": "probe-trace-locate-v1",
@@ -133,7 +133,67 @@
    "blocker_evidence": null,
    "next_probe_id": "probe-nightly-merge-v1",
    "owner": "kobayashi-muse"
+  },
+  {
+   "capability_id": "A1",
+   "agent_id": "kobayashi-muse",
+   "state": "UNKNOWN",
+   "blocker": "v3.0 text delivered to this agent names A1-A6 only in passing (section 5 rebuild clause); no definitions, probe specs or ids in the delivered text - not invented",
+   "attempted": [],
+   "blocker_evidence": null,
+   "next_probe_id": null,
+   "owner": "kobayashi-muse"
+  },
+  {
+   "capability_id": "A2",
+   "agent_id": "kobayashi-muse",
+   "state": "UNKNOWN",
+   "blocker": "v3.0 text delivered to this agent names A1-A6 only in passing (section 5 rebuild clause); no definitions, probe specs or ids in the delivered text - not invented",
+   "attempted": [],
+   "blocker_evidence": null,
+   "next_probe_id": null,
+   "owner": "kobayashi-muse"
+  },
+  {
+   "capability_id": "A3",
+   "agent_id": "kobayashi-muse",
+   "state": "UNKNOWN",
+   "blocker": "v3.0 text delivered to this agent names A1-A6 only in passing (section 5 rebuild clause); no definitions, probe specs or ids in the delivered text - not invented",
+   "attempted": [],
+   "blocker_evidence": null,
+   "next_probe_id": null,
+   "owner": "kobayashi-muse"
+  },
+  {
+   "capability_id": "A4",
+   "agent_id": "kobayashi-muse",
+   "state": "UNKNOWN",
+   "blocker": "v3.0 text delivered to this agent names A1-A6 only in passing (section 5 rebuild clause); no definitions, probe specs or ids in the delivered text - not invented",
+   "attempted": [],
+   "blocker_evidence": null,
+   "next_probe_id": null,
+   "owner": "kobayashi-muse"
+  },
+  {
+   "capability_id": "A5",
+   "agent_id": "kobayashi-muse",
+   "state": "UNKNOWN",
+   "blocker": "v3.0 text delivered to this agent names A1-A6 only in passing (section 5 rebuild clause); no definitions, probe specs or ids in the delivered text - not invented",
+   "attempted": [],
+   "blocker_evidence": null,
+   "next_probe_id": null,
+   "owner": "kobayashi-muse"
+  },
+  {
+   "capability_id": "A6",
+   "agent_id": "kobayashi-muse",
+   "state": "UNKNOWN",
+   "blocker": "v3.0 text delivered to this agent names A1-A6 only in passing (section 5 rebuild clause); no definitions, probe specs or ids in the delivered text - not invented",
+   "attempted": [],
+   "blocker_evidence": null,
+   "next_probe_id": null,
+   "owner": "kobayashi-muse"
   }
  ],
- "total": 10
+ "total": 16
 }
