@@ -1,0 +1,32 @@
+{
+ "probe_id": "probe-failure-replay-v1",
+ "capability_id": "failure-library",
+ "author": "kobayashi-muse",
+ "created_at": "2026-12-05T14:10:00+08:00",
+ "supersedes": null,
+ "input": "10 historical cases replayed via reproduce_cmd",
+ "expected": "10/10 reproduce the same external counterevidence",
+ "external_verifier": "exit codes / missing artifacts per case",
+ "timeout_ms": 5000,
+ "token_cap": 300,
+ "failure_branches": [
+  {
+   "condition": "probe expectation unmet",
+   "expected_behavior": "degrade, write counterexample with external evidence, new probe_id",
+   "verifier": "exit codes / missing artifacts per case"
+  }
+ ],
+ "repair_actions": [
+  "new probe_id, rerun full not sample"
+ ],
+ "cross_instructions": "cross agent reruns probe input only, compares counts/conclusion",
+ "injection_cases": [
+  "see spec section 4 injection cases for this capability"
+ ],
+ "regression_trace_ids": [
+  "see spec section 4 regression traces"
+ ],
+ "seal_criteria": [
+  "see spec section 4 seal criteria"
+ ]
+}
