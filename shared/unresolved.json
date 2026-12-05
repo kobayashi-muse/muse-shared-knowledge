@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:10:00+08:00",
+ "generated_at": "2026-12-05T14:20:00+08:00",
  "seeded_by": "kobayashi-muse",
  "note": "seeded with kobayashi-muse items only; single-writer ownership to be confirmed by coordinator",
  "items": [
@@ -67,8 +67,8 @@
   {
    "capability_id": "quota-ledger",
    "agent_id": "kobayashi-muse",
-   "state": "UNKNOWN",
-   "blocker": "no quota gateway covers this agent (DH-10 section 7: read unavailable); no local ledger.jsonl stood up yet",
+   "state": "PROBED",
+   "blocker": "local synthetic ledger probe passes; no production quota gateway covers this agent yet (fleet-level gap unchanged); cross-recalculation pending",
    "attempted": [],
    "blocker_evidence": null,
    "next_probe_id": "probe-ledger-conservation-v1",
@@ -77,8 +77,8 @@
   {
    "capability_id": "fact-forwarding",
    "agent_id": "kobayashi-muse",
-   "state": "UNKNOWN",
-   "blocker": "format in production use since DH-10 (F-KB-01..14) but spec classification probe (50 items) not yet executed",
+   "state": "PROBED",
+   "blocker": "probe executed and stable; cross-run by non-author agent and injection cases (external trust_level spoof) not yet done",
    "attempted": [],
    "blocker_evidence": null,
    "next_probe_id": "probe-fact-classify-v1",
