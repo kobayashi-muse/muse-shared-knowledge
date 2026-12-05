@@ -19,5 +19,14 @@
  "unresolved_reason": "local skills exist; zero-context cross-agent run under this spec not yet done",
  "attempted": [],
  "blocker_evidence": null,
- "next_probe_id": "probe-skill-zero-context-v1"
+ "next_probe_id": "probe-skill-zero-context-v1",
+ "live_since": null,
+ "task_ids": [],
+ "acquire_during_task": [],
+ "gate_rejections": [],
+ "heal_events": [],
+ "meta_verify": [],
+ "bud_transfer": [],
+ "dag_bindings": [],
+ "pass_at_n_history": []
 }
