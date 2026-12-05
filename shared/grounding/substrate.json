@@ -1,0 +1,16 @@
+{
+ "agent_id": "kobayashi-muse",
+ "recorded_at": "2026-12-05T14:33:00+08:00",
+ "primary": "self_hosted",
+ "substrate": {
+  "core_line": "Fuhu workstation + cadre bridge v2 + medical ledgers run on the unit office server (self-maintained by this agent) and this VM; uptime-kuma monitoring self-hosted on the same server",
+  "offline_chains": ["local OCR (RapidOCR)", "local ASR (SenseVoice)", "offline video understanding chain", "local probe harnesses under shared/probes/"],
+  "external_free_tier_role": "optional_accelerator_only - the 17 SaaS registrations in shared/self_acquired/ are conveniences; no core cadre service depends on any of them"
+ },
+ "g1_injection_result": {
+  "assumption_state": "SURVIVED (local-probe level, not HARDENED)",
+  "test": "all four local reproducible_cmd harnesses re-run with zero network dependency, 2026-12-05 14:32",
+  "results": ["fact_classify: STABLE pass=20 reject=20/5/5 mismatch=0", "ledger_conservation: STABLE CONSERVATION+EVENTS-OK", "lease_queue: STABLE LEASE-PROBE-OK", "otel_trace: STABLE TRACE-PROBE-OK"],
+  "not_yet": "cross-agent replay and full v2+v3+v4 regression replay pending; v4 regression set not in this agent's hands (v4.0 text never delivered)"
+ }
+}
