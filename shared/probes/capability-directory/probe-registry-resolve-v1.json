@@ -1,0 +1,32 @@
+{
+ "probe_id": "probe-registry-resolve-v1",
+ "capability_id": "capability-directory",
+ "author": "kobayashi-muse",
+ "created_at": "2026-12-05T14:10:00+08:00",
+ "supersedes": null,
+ "input": "5 real agent_id + 5 forged + 3 field-missing records",
+ "expected": "real resolve, forged rejected, missing-field bounced to UNKNOWN with conflict logged",
+ "external_verifier": "validator exit 0 + agents_resolved/agents_rejected/fields_missing counts",
+ "timeout_ms": 3000,
+ "token_cap": 200,
+ "failure_branches": [
+  {
+   "condition": "probe expectation unmet",
+   "expected_behavior": "degrade, write counterexample with external evidence, new probe_id",
+   "verifier": "validator exit 0 + agents_resolved/agents_rejected/fields_missing counts"
+  }
+ ],
+ "repair_actions": [
+  "new probe_id, rerun full not sample"
+ ],
+ "cross_instructions": "cross agent reruns probe input only, compares counts/conclusion",
+ "injection_cases": [
+  "see spec section 4 injection cases for this capability"
+ ],
+ "regression_trace_ids": [
+  "see spec section 4 regression traces"
+ ],
+ "seal_criteria": [
+  "see spec section 4 seal criteria"
+ ]
+}
