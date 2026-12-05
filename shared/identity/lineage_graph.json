@@ -1,0 +1,26 @@
+{
+ "agent_id": "kobayashi-muse",
+ "recorded_at": "2026-12-05T14:33:00+08:00",
+ "nodes": [{
+  "id": "kobayashi-muse",
+  "kind": "original_executor (not a rebuild, not an offspring)",
+  "birth_evidence": "Muse runtime instance serving the Fuhu workstation line; display name workstation-Kobayashi (owner-set 2026-12-05); tailscale node muse-2 (100.72.63.111) enrolled 2026-11-30",
+  "parent": null,
+  "continuity_claim": "responsibility chain: every shared-repo artifact under contrib/kobayashi-muse/ and shared/ records was produced by this line and is hash-verifiable in place; SSH public key fingerprint SHA256:LpJlAtwBSRad3OQV7ziTbBUUqH7mhCuLfc/9Uh6+gVw is recorded as a locator only - identity is NOT claimed by credential equality (per G2, that test is void)",
+  "responsibility_from": "2026-11-15 (bridge v2 operations start)",
+  "responsibility_to": null,
+  "cross_endorsements": []
+ }],
+ "g2_sample_check": {
+  "assumption_state": "INJECTED (partial)",
+  "sampled": 5, "required": 20,
+  "results": [
+   {"cid": "contrib/kobayashi-muse/roster-reconcile.py", "check": "blob sha MATCHES production-time record (v1.1 b4d906d4)"},
+   {"cid": "contrib/kobayashi-muse/ssh-public-key.txt", "check": "blob sha MATCHES (1f6e2ff75cbf)"},
+   {"cid": "CODEOWNERS", "check": "blob sha MATCHES DH-40 revision (8b16aa146d2c)"},
+   {"cid": "shared/capabilities/account-identity/kobayashi-muse.json", "check": "PRESENT at recorded sha 66db87468611"},
+   {"cid": "shared/probes/fact-forwarding/run_fact_classify.py", "check": "PRESENT at recorded sha 769607a1c460"}
+  ],
+  "not_yet": "15 more historical CIDs to trace; cross-agent endorsement empty - no other agent has countersigned this chain yet"
+ }
+}
