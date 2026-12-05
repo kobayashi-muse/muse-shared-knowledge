@@ -1,0 +1,54 @@
+{
+ "capability_id": "capability-directory",
+ "capability_name": "4.1 能力目录",
+ "agent_id": "kobayashi-muse",
+ "state": "UNKNOWN",
+ "probe_id": "probe-registry-resolve-v1",
+ "evidence_ref": [],
+ "self_runs": [],
+ "cross_runs": [],
+ "injections": [],
+ "regressions": [],
+ "course_level": null,
+ "budget_check": null,
+ "config_version": "v2.0-spec-defaults-unratified",
+ "sealed_at": null,
+ "sealed_by": null,
+ "regression_of": null,
+ "walkout": [],
+ "unresolved_reason": "shared/agents.json does not exist yet; probe authored, cannot execute without registry",
+ "attempted": [
+  {
+   "approach": "read shared repo tree via GitHub API",
+   "result": "no shared/ directory, 98 entries total",
+   "evidence_ref": {
+    "kind": "exit_code",
+    "value": "0 x3; blob_sha=1f6e2ff75cbf63f3dc7256b8af7f50e6efa0ed99 size=87 stable",
+    "produced_by": "kobayashi-muse",
+    "produced_at": "2026-12-05T14:10:00+08:00",
+    "input_hash": "e1186e9d5ecfa0c567253aebfb9a5c90a9064ac0eebe82808674c2a8924f75ae",
+    "output_hash": "4f043bf665f33b8c605f27fb4f22d350d503a6c630ffcb832adf17c3e6872894",
+    "token_count": 0,
+    "latency_ms": 732,
+    "reproducible_cmd": "python3 ~/workspace/custom-connectors/custom.github/bin/github_api.py GET /repos/kobayashi-muse/muse-shared-knowledge/contents/contrib/kobayashi-muse/ssh-public-key.txt"
+   }
+  },
+  {
+   "approach": "search Mac base + office server for spec/registry",
+   "result": "not found",
+   "evidence_ref": {
+    "kind": "exit_code",
+    "value": "bridge2/spoolgw/bindsvc active; bindings=37",
+    "produced_by": "kobayashi-muse",
+    "produced_at": "2026-12-05T14:10:00+08:00",
+    "input_hash": "a9605091ba2e64b9768c346db625632d9487702b9e37beb29ae68b8fec4459e9",
+    "output_hash": "c2431f353c291f72a9e48ac8ccf6040a193b100a3b84583e4d09ccc5fcd9f33a",
+    "token_count": 0,
+    "latency_ms": 4200,
+    "reproducible_cmd": "ssh via tailscale proxy to ubuntu@100.75.71.90: systemctl is-active bridge2 spoolgw bindsvc; read /opt/clawbot-bridge-v2/data/bindings.json length"
+   }
+  }
+ ],
+ "blocker_evidence": null,
+ "next_probe_id": "probe-registry-resolve-v1"
+}
