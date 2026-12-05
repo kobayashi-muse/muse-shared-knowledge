@@ -56,5 +56,14 @@
  "unresolved_reason": "probe executed and stable; cross-run by non-author agent and injection cases (external trust_level spoof) not yet done",
  "attempted": [],
  "blocker_evidence": null,
- "next_probe_id": "probe-fact-classify-v1"
+ "next_probe_id": "probe-fact-classify-v1",
+ "live_since": null,
+ "task_ids": [],
+ "acquire_during_task": [],
+ "gate_rejections": [],
+ "heal_events": [],
+ "meta_verify": [],
+ "bud_transfer": [],
+ "dag_bindings": [],
+ "pass_at_n_history": []
 }
