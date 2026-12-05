@@ -1,0 +1,12 @@
+{
+ "case_id": "case-roster-header-miscount-20261205",
+ "trigger": "roster-reconcile v1.0 run on cadre name lists (xls/xlsx with header row)",
+ "wrong_action": "header row counted as a person record: +1 person and +1 internal duplicate per file",
+ "external_counterevidence": "synthetic-fixture test output mismatch (expected counts vs actual, documented in v1.1 docstring and 2026-12-05 learning ledger)",
+ "attribution_tag": "missing-header-skip",
+ "reproduced_by": [
+  "kobayashi-muse"
+ ],
+ "reproduce_cmd": "run contrib/kobayashi-muse/roster-reconcile.py at commit b4d906d4^ (v1.0) on a fixture xlsx with header row; compare totals against fixture ground truth",
+ "created_at": "2026-12-05T14:10:00+08:00"
+}
