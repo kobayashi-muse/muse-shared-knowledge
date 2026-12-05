@@ -1,5 +1,14 @@
 # -*- coding: utf-8 -*-
-"""名册核对工具（roster-reconcile）v1.0 — 2026-12-05 入仓版
+"""名册核对工具（roster-reconcile）v1.1 — 2026-12-05 本地验证修补版
+
+v1.1 改动（2026-12-05 午间轮合成数据实测发现，见 douyin_learning.md 当轮记录）：
+- 跳过表头行：v1.0 把“证件号/姓名”表头当成一条人员记录计入（每文件虚增 1 人、
+  虚增 1 条内部重复），v1.1 按证件号列字面值跳过表头行。
+- 已知局限（未改代码、只记口径）：数值型 18 位证件号在 xlsx 里以 float64 存取会丢
+  精度（实测 …011007 → …011008），工具无法从值本身还原；含数值型证件号的文件须
+  先在 Excel 里把证件号列转文本再核对；真实曾姐名单均为文本型证件号，此局限不
+  影响已跑过的四轮。
+- .xls  leg 需 xlrd，本机系统 Python 未装（PEP 668 拦 --user 安装），验证走 venv。
 
 用途：把业务科室发来的分队名单（.xls/.xlsx，zip 打包或散文件）与工作台底册
 成员库按证件号逐人核对，产出可复算的差异清单。方法固化自 2026-12-01～12-04
@@ -96,6 +105,8 @@ def collect_incoming(src: Path):
                 if len(row) <= ID_COL:
                     continue
                 idn = norm_id(row[ID_COL])
+                if idn in ("证件号", "身份证号", "身份证号码", "证件号码"):
+                    continue  # v1.1: 表头行不计入（真实证件号不可能是这几个字面值）
                 name = str(row[NAME_COL]).strip() if len(row) > NAME_COL and row[NAME_COL] else ""
                 if not idn and not name:
                     blanks += 1
