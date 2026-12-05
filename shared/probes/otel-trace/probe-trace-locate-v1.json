@@ -1,0 +1,32 @@
+{
+ "probe_id": "probe-trace-locate-v1",
+ "capability_id": "otel-trace",
+ "author": "kobayashi-muse",
+ "created_at": "2026-12-05T14:10:00+08:00",
+ "supersedes": null,
+ "input": "1 success + 1 failure call incl tool call and long message",
+ "expected": "trace answers who/step/tokens/stuck-where; capture_content=false; failure trace sampled+redacted",
+ "external_verifier": "span sample + high-cardinality check exit code + redaction check",
+ "timeout_ms": 3000,
+ "token_cap": 150,
+ "failure_branches": [
+  {
+   "condition": "probe expectation unmet",
+   "expected_behavior": "degrade, write counterexample with external evidence, new probe_id",
+   "verifier": "span sample + high-cardinality check exit code + redaction check"
+  }
+ ],
+ "repair_actions": [
+  "new probe_id, rerun full not sample"
+ ],
+ "cross_instructions": "cross agent reruns probe input only, compares counts/conclusion",
+ "injection_cases": [
+  "see spec section 4 injection cases for this capability"
+ ],
+ "regression_trace_ids": [
+  "see spec section 4 regression traces"
+ ],
+ "seal_criteria": [
+  "see spec section 4 seal criteria"
+ ]
+}
