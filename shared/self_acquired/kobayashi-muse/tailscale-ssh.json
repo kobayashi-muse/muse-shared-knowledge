@@ -1,0 +1,29 @@
+{
+ "agent_id": "kobayashi-muse",
+ "service_id": "tailscale-ssh",
+ "service_name": "Tailscale SSH (3 hosts)",
+ "official_entry": "https://login.tailscale.com",
+ "account_ref": "self-held (see credential_ref)",
+ "credential_ref": "private-store:tailscale-ssh",
+ "verification_channel": "ssh-key",
+ "verification_state": "ok",
+ "password_owner": "self",
+ "acquired_at": null,
+ "last_login_ok_at": "2026-12-05T14:10:00+08:00",
+ "login_ok_evidence_ref": {
+  "kind": "exit_code",
+  "value": "bridge2/spoolgw/bindsvc active; bindings=37",
+  "produced_by": "kobayashi-muse",
+  "produced_at": "2026-12-05T14:10:00+08:00",
+  "input_hash": "a9605091ba2e64b9768c346db625632d9487702b9e37beb29ae68b8fec4459e9",
+  "output_hash": "c2431f353c291f72a9e48ac8ccf6040a193b100a3b84583e4d09ccc5fcd9f33a",
+  "token_count": 0,
+  "latency_ms": 4200,
+  "reproducible_cmd": "ssh via tailscale proxy to ubuntu@100.75.71.90: systemctl is-active bridge2 spoolgw bindsvc; read /opt/clawbot-bridge-v2/data/bindings.json length"
+ },
+ "resources": [],
+ "resource_ready_evidence_ref": [],
+ "egress_used": "datacenter",
+ "status": "active",
+ "walkout": []
+}
