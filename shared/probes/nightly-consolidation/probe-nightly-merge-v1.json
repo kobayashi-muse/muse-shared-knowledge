@@ -1,0 +1,32 @@
+{
+ "probe_id": "probe-nightly-merge-v1",
+ "capability_id": "nightly-consolidation",
+ "author": "kobayashi-muse",
+ "created_at": "2026-12-05T14:10:00+08:00",
+ "supersedes": null,
+ "input": "4 nights of signed facts/failures/probe results consolidated by low-priority agent",
+ "expected": "net skill entries down nightly; bud token down >=20%; pair test not worse; cross-verified",
+ "external_verifier": "nightly/{date}.json 4-night comparison + bud_token_before/after",
+ "timeout_ms": 60000,
+ "token_cap": 2000,
+ "failure_branches": [
+  {
+   "condition": "probe expectation unmet",
+   "expected_behavior": "degrade, write counterexample with external evidence, new probe_id",
+   "verifier": "nightly/{date}.json 4-night comparison + bud_token_before/after"
+  }
+ ],
+ "repair_actions": [
+  "new probe_id, rerun full not sample"
+ ],
+ "cross_instructions": "cross agent reruns probe input only, compares counts/conclusion",
+ "injection_cases": [
+  "see spec section 4 injection cases for this capability"
+ ],
+ "regression_trace_ids": [
+  "see spec section 4 regression traces"
+ ],
+ "seal_criteria": [
+  "see spec section 4 seal criteria"
+ ]
+}
