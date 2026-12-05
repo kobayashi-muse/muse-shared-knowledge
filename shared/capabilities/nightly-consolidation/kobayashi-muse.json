@@ -1,0 +1,23 @@
+{
+ "capability_id": "nightly-consolidation",
+ "capability_name": "4.8 夜间整合",
+ "agent_id": "kobayashi-muse",
+ "state": "UNKNOWN",
+ "probe_id": "probe-nightly-merge-v1",
+ "evidence_ref": [],
+ "self_runs": [],
+ "cross_runs": [],
+ "injections": [],
+ "regressions": [],
+ "course_level": null,
+ "budget_check": null,
+ "config_version": "v2.0-spec-defaults-unratified",
+ "sealed_at": null,
+ "sealed_by": null,
+ "regression_of": null,
+ "walkout": [],
+ "unresolved_reason": "analogous practice exists (06:50 reconciliation, morning briefing) but not the 9-step spec; no nightly/{date}.json produced",
+ "attempted": [],
+ "blocker_evidence": null,
+ "next_probe_id": "probe-nightly-merge-v1"
+}
