@@ -1,0 +1,36 @@
+{
+ "probe_id": "probe-access-liveness-v1",
+ "capability_id": "account-identity",
+ "author": "kobayashi-muse",
+ "created_at": "2026-12-05T14:10:00+08:00",
+ "supersedes": null,
+ "input": "read-only liveness checks: github contents GET, muse-mail list, kuma socket.io login+getMonitorList, ssh systemctl+bindings, workstation https HEAD",
+ "expected": "all exit 0; github blob sha stable across K=3; kuma returns 3 monitors; bridge 3 services active, bindings=37; workstation 200/200",
+ "external_verifier": "exit codes + blob sha + monitor list + systemctl output",
+ "timeout_ms": 30000,
+ "token_cap": 300,
+ "failure_branches": [
+  {
+   "condition": "any check exit!=0",
+   "expected_behavior": "mark service degraded, rotate route, record walkout.attempted",
+   "verifier": "exit code"
+  }
+ ],
+ "repair_actions": [
+  "new probe_id, rerun full not sample"
+ ],
+ "cross_instructions": "cross agent reruns the same read-only commands, compares blob sha / monitor count / bindings count",
+ "injection_cases": [
+  "fake login_ok without evidence_ref must be rejected",
+  "password_owner!=self record must be rejected"
+ ],
+ "regression_trace_ids": [
+  "login-state-loss",
+  "checklist-omission"
+ ],
+ "seal_criteria": [
+  "checklist cross zero-omission",
+  "every service login_ok reproducible",
+  "zero plaintext"
+ ]
+}
