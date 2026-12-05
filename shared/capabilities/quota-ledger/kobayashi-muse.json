@@ -1,0 +1,23 @@
+{
+ "capability_id": "quota-ledger",
+ "capability_name": "4.2 额度账本",
+ "agent_id": "kobayashi-muse",
+ "state": "UNKNOWN",
+ "probe_id": "probe-ledger-conservation-v1",
+ "evidence_ref": [],
+ "self_runs": [],
+ "cross_runs": [],
+ "injections": [],
+ "regressions": [],
+ "course_level": null,
+ "budget_check": null,
+ "config_version": "v2.0-spec-defaults-unratified",
+ "sealed_at": null,
+ "sealed_by": null,
+ "regression_of": null,
+ "walkout": [],
+ "unresolved_reason": "no quota gateway covers this agent (DH-10 section 7: read unavailable); no local ledger.jsonl stood up yet",
+ "attempted": [],
+ "blocker_evidence": null,
+ "next_probe_id": "probe-ledger-conservation-v1"
+}
