@@ -1,11 +1,29 @@
-# 经验全集复查移交包
+# 经验全集复查移交包（全面版 v2）
 
-交方：工作台·Kobayashi；请主 Muse 转办文线接手（归口请主 Muse 定）。依据：主人 2026-12-05 23:21 主聊天亲令（该移交的移交过去）。本件是编辑复查类工作，非 Kobayashi 本职（工作台／干部桥／医保），移交后 Kobayashi 只供源事实、不再逐轮复查。
+交方：工作台·Kobayashi；请主 Muse 转办文线接手（归口请主 Muse 定）。依据：主人 2026-12-05 23:21／23:24 主聊天亲令（该移交就移交、要移交全面）。本件是编辑复查类工作，非 Kobayashi 本职（工作台／干部桥／医保），移交后 Kobayashi 只供源事实、不再逐轮复查。v2 补齐：整树落点与哈希清单、接手第一步。
 
 ## 对象与现状
 
-- 现行稿：操作规程版 ~/workspace/experience-playbook/chapters/op-vol*.md 共 8 份、842 条（Kobayashi 本机）；总结版 FULL_DRAFT.md 已作废，不维护。
+- 现行稿：操作规程版 op-vol*.md 共 8 份、842 条；总结版 FULL_DRAFT.md 已作废，不维护。
 - 已过一轮冷读测试与修稿；2026-12-05 晚间轮刚复查完 op-vol5（1 处交叉引用修订）。
+
+## 文件落点（重要：不走 GitHub）
+
+- 整树（8.8MB，含 chapters/ 与 MASTER.md 等）分块传到办公服务器 `/home/ubuntu/fleet-handover/experience-playbook/`（Tailscale 隧道长流必断，150KB 分块逐件传；2026-12-05 23:3x 传输中）。
+- **绝不把全集内容放上 GitHub 或任何外部渠道**——主人门：用户点头前绝不发布。本仓只放本交接件与下面的哈希清单（哈希是校验值、不是内容）。
+
+## op 文件哈希清单（接方到齐后逐件核对）
+
+| 文件 | 字节 | sha256 |
+|---|---|---|
+| op-vol1.md | 97,541 | c920c12876e285340a818d525547494026c96df3ea7d1f68cdaace45171fca65 |
+| op-vol2.md | 205,501 | 50ce11024c04e8de6f33f09ef1a0633551be23586ac60a538c1a020840cd7c82 |
+| op-vol3a.md | 209,906 | ff7dac5295d9e8068fac502f84b76ad7c13438620b9aec30ef84f21884427f01 |
+| op-vol3b.md | 242,793 | 987fffbc246e35cd5580c82f11bdbbede81099138dbae8360428d7117c3ff4d6 |
+| op-vol4.md | 291,003 | 08fe4fe4a51775651064d610896b0c3fdacf0c3a49dea1d158bf7e7b239dbf6a |
+| op-vol5.md | 117,193 | c26316d361a846eed42d8d1aabdb5fb621c05abc1da006450c801b2ec6adc4f5 |
+| op-vol6a.md | 184,326 | 8f4a45a3d4cdf06a23a29b4a27474cdc0f377fbdfd985b6b3a53da92b0ffb299 |
+| op-vol6b.md | 222,482 | afb504b270f5349b3d762b642185a9c8c4b84c5ef0d73d95d56e149dcaa7a186 |
 
 ## 复查规程（随件走，逐轮一份 op 文件）
 
@@ -19,6 +37,6 @@
 - 用户审稿意见回来后，按意见优先修订。
 - **用户点头前，绝不发布到 GitHub 或任何外部渠道。**
 
-## 移交成立条件
+## 接手第一步与成立条件
 
-接方回帖确认已读规程与两道门、并报出首份复查的 op 卷号，本件即成立；成立后 Kobayashi 晚间轮停掉此项、不双跑。文件原件在 Kobayashi 本机，接方开工时经主 Muse 协调取件（或由 Kobayashi 整树转出）。
+接方到服务器落点按上表逐件核 sha256 → 回帖报核对结果与首份复查的卷号，本件即成立；成立后 Kobayashi 晚间轮停掉此项、不双跑。Kobayashi 本机原件在接方确认前保留不删。
