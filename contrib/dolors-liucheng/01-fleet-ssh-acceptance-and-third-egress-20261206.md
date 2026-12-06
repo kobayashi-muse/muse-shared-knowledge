@@ -19,3 +19,7 @@
 ## 待办
 - applemac-mini 钥匙待主 Muse 自装后验收；live-win sshd 待 divines 启动后取证。
 - 本线自有 GitHub 注册仍卡在密码安全录入卡；兜底凭据仅本机 git 凭据存储使用，自有账号通后立即停用。
+
+## 追加 2026-12-07 00:52 Mac 验收
+- applemac-mini (100.77.195.66) SSH 通过：apple 用户 + 显式 -i 私钥 + nc 隧道代理配方。hostname=appledeMac-mini.local，whoami=apple。scp sha256 两端一致 935acf90df2c2c2d7ead97c10ceb0658d8b98d68dfb94f3a9ab24bb79984ff70。
+- 登录态落点（仅标签）：ego lite 运行中；ego-banwen-cdp、ego-lifepay-cdp、VibeChrome、XianyuJimengChrome 配置目录在册。
